@@ -9,6 +9,7 @@ Read the [About page](./about.md). Very cool.
 
 ## Blog posts
 
+- [2026/Dec/07: Extra Credit: Zone](./posts/2026-12-07-extra-credit-zone.md)
 - [2026/Dec/04: Medea, Lysistrata](./posts/2026-12-04-medea-lysistrata.md)
 - [2026/Nov/28: Extra Credit: Kahaani](./posts/2026-11-28-extra-credit-kahaani.md)
 - [2026/Nov/21: Extra Credit: Amrum](./posts/2026-11-21-extra-credit-amrum.md)
