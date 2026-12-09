@@ -9,6 +9,7 @@ Read the [About page](./about.md). Very cool.
 
 ## Blog posts
 
+- [2026/Dec/11: Metamorphoses, The New Testament Gospels](./posts/2026-12-11-metamorphoses-the-new-testament-gospels.md)
 - [2026/Dec/07: Extra Credit: Zone](./posts/2026-12-07-extra-credit-zone.md)
 - [2026/Dec/04: Medea, Lysistrata](./posts/2026-12-04-medea-lysistrata.md)
 - [2026/Nov/28: Extra Credit: Kahaani](./posts/2026-11-28-extra-credit-kahaani.md)
