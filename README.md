@@ -9,6 +9,7 @@ Read the [About page](./about.md). Very cool.
 
 ## Blog posts
 
+- [2026/Dec/18: Beowulf, Inferno](./posts/2026-12-18-beowulf-inferno.md)
 - [2026/Dec/14: Extra Credit: Silent Friend](./posts/2026-12-14-extra-credit-silent-friend.md)
 - [2026/Dec/11: Metamorphoses, The New Testament Gospels](./posts/2026-12-11-metamorphoses-the-new-testament-gospels.md)
 - [2026/Dec/07: Extra Credit: Zone](./posts/2026-12-07-extra-credit-zone.md)
