@@ -9,6 +9,7 @@ Read the [About page](./about.md). Very cool.
 
 ## Blog posts
 
+- [2026/Dec/25: The Canterbury Tales, Rime Sparse, Sonnets](./posts/2026-12-25-the-canterbury-tales-rime-sparse-sonnets.md)
 - [2026/Dec/22: Extra Credit: The Final Piece](./posts/2026-12-22-extra-credit-the-final-piece.md)
 - [2026/Dec/18: Beowulf, Inferno](./posts/2026-12-18-beowulf-inferno.md)
 - [2026/Dec/14: Extra Credit: Silent Friend](./posts/2026-12-14-extra-credit-silent-friend.md)
