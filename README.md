@@ -10,6 +10,7 @@ Read the [About page](./about.md). Very cool.
 ## Blog posts
 
 - [2027/Jan/01: The Prince, Utopia](./posts/2027-01-01-the-prince-utopia.md)
+- [2026/Dec/28: Extra Credit: The Luddite](./posts/2026-12-28-extra-credit-the-luddite.md)
 - [2026/Dec/25: Extra Credit: Paolo's Version](./posts/2026-12-25-extra-credit-paolos-version.md)
 - [2026/Dec/25: The Canterbury Tales, Rime Sparse, Sonnets](./posts/2026-12-25-the-canterbury-tales-rime-sparse-sonnets.md)
 - [2026/Dec/22: Extra Credit: The Final Piece](./posts/2026-12-22-extra-credit-the-final-piece.md)
